@@ -8,7 +8,7 @@ Open **Lab Assignment 8** in the **Week 12–13 Activities** group in Blackboard
 
 ## Starter Files
 
-- `Main.java`: optional Java entry-point scaffold. Rename or replace it as required by the handout, and use a separate file for each public class.
+- `ArrayStatistics.java`
 - [AI Use Policy](AI-Use-Policy.md)
 - [GitHub Copilot Use Report](AI-Use-Report.md)
 
