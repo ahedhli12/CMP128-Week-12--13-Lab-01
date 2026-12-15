@@ -4,6 +4,8 @@ This is the public starter repository for **CMP 128 – Computer Science I (Java
 
 ## Assignment
 
+Read the [lab assignment guide](CMP128-Week-12--13-Lab-01.md) before beginning.
+
 Open **Lab Assignment 8** in the **Week 12–13 Activities** group in Blackboard Ultra. Read the original directions and download any attachments there. The handout controls the required class names, files, inputs, and outputs.
 
 ## Starter Files
